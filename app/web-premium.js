@@ -16,7 +16,8 @@
  // ------------------------------------------------------------------ entitlement
  const active=()=>(entitlement?.rows||[]).filter(r=>r.current_end&&Date.parse(r.current_end)>Date.now());
  const renewing=()=>(entitlement?.rows||[]).find(r=>r.source==='razorpay'&&r.current_end&&Date.parse(r.current_end)>Date.now()&&!r.cancel_at_cycle_end&&r.status!=='cancelled');
- const hasAccess=()=>auth.signedIn()&&active().length>0;
+ const free=()=>cfg.freeAccess===true;   // everything is free: any signed-in account has full access (the database's has_premium agrees through app_flags.free_access)
+ const hasAccess=()=>auth.signedIn()&&(free()||active().length>0);
  const daysLeft=()=>auth.signedIn()?Math.max(0,...active().map(r=>(Date.parse(r.current_end)-Date.now())/86400000)):0;
  async function refresh(){
   if(!configured||!auth.signedIn())return hasAccess();
@@ -121,11 +122,11 @@
    html=`${close}<h2 id="wa-title">Your account</h2><p class="wa-email">${esc(auth.email())}</p>
    <p class="wa-sync wa-sync-${st.state}">${esc(sync.text())}</p>
    ${st.state==='stale'?'<button type="button" class="cs-primary" data-web-reload>Reload to combine progress</button>':''}
-   <h3>Premium</h3>
-   ${now?`<div class="pm-active">✓ Premium active · ${esc(plans[now.plan]?.label||'')}</div><p>${now.cancel_at_cycle_end||now.status==='cancelled'?'Ends':'Renews'} on ${date(now.current_end)}.</p>`:'<p>No active Premium on this account.</p>'}
+   ${free()?'<h3>Free access</h3><p>Everything on CLAT Champ is free for now: every set, every mock and Question of the Day. No payment needed.</p>':`<h3>Premium</h3>
+   ${now?`<div class="pm-active">✓ Premium active · ${esc(plans[now.plan]?.label||'')}</div><p>${now.cancel_at_cycle_end||now.status==='cancelled'?'Ends':'Renews'} on ${date(now.current_end)}.</p>`:'<p>No active Premium on this account.</p>'}`}
    ${err}${note}
    ${renew?`<button type="button" class="cs-text-button" data-wa="cancel" ${dis}>Cancel automatic renewal</button>`:''}
-   <button type="button" class="cs-text-button" data-wa="refresh" ${dis}>Refresh Premium status</button>
+   ${free()?'':`<button type="button" class="cs-text-button" data-wa="refresh" ${dis}>Refresh Premium status</button>`}
    <button type="button" class="cs-text-button" data-wa="signout" ${dis}>Sign out of this browser</button>
    <button type="button" class="cs-text-button wa-danger" data-wa="delete-ask" ${dis}>Delete my account</button>
    <p class="wa-small">Signing out removes your progress from this browser; it stays in your account. Billing questions: <a href="mailto:support@clatchamp.com">support@clatchamp.com</a> · <a href="/refunds/">Cancellation &amp; refunds</a></p>`;
@@ -134,7 +135,7 @@
    const renew=renewing();
    html=`${close}<h2 id="wa-title">Delete your account?</h2>
    <p>This permanently deletes your account, your profile and all practice progress saved to it, and signs you out. It can’t be undone.</p>
-   ${renew?'<p><b>Your Premium subscription will stop immediately</b> and the rest of the paid period won’t be refunded. To keep Premium until it ends, cancel renewal instead and delete your account later.</p>':hasAccess()?'<p><b>You have paid Premium time left.</b> Deleting your account ends it, and the unused time won’t be refunded.</p>':''}
+   ${renew?'<p><b>Your Premium subscription will stop immediately</b> and the rest of the paid period won’t be refunded. To keep Premium until it ends, cancel renewal instead and delete your account later.</p>':active().length>0?'<p><b>You have paid Premium time left.</b> Deleting your account ends it, and the unused time won’t be refunded.</p>':''}
    ${err}${note}
    <div class="wa-actions"><button type="button" class="cs-primary wa-danger-button" data-wa="delete" ${dis}>${busy?'Deleting…':'Delete my account'}</button><button type="button" class="cs-text-button" data-wa="account" ${dis}>Keep my account</button></div>`;
   }
@@ -215,6 +216,7 @@
  // ------------------------------------------------------------------ CLATPremium interface
  function controls(){
   const priceButtons=Object.keys(plans).map(p=>`<button class="pm-plan" data-practice="premium-plan" data-product="${productIds[p]}" aria-pressed="${selected===p}" ${busy?'disabled':''}><span>${plans[p].label}<small>${plans[p].note}</small></span><strong>${esc(cfg.prices?.[p])}</strong></button>`).join('');
+  if(configured&&free())return auth.signedIn()?`<div class="pm-active">✓ Everything is free</div><p class="pm-billing">Every set and every mock is open on your account. No payment needed.</p>`:`<p class="pm-billing">Everything on CLAT Champ is free with an account.</p><button class="cs-primary" data-web-account>Sign in to open everything</button>`;
   if(configured&&hasAccess()&&(daysLeft()>30||!payOpen())){const now=active()[0];return `<div class="pm-active">✓ Premium active · All five subjects</div><p class="pm-billing">${now.cancel_at_cycle_end||now.status==='cancelled'?'Ends':'Renews'} on ${date(now.current_end)}.</p><button class="cs-text-button" data-web-account>Manage account</button>`;}
   if(!configured||!payOpen())return `<div class="pm-plans" role="group" aria-label="Premium passes">${priceButtons}</div><button class="cs-primary" disabled>Premium opens shortly</button><p class="pm-billing">We’re finishing secure payments for Premium. Everything free — one full set per subject, Mock 1 and Question of the Day — works now.</p>`;
   planSeen();

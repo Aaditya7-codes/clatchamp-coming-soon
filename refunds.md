@@ -1,13 +1,15 @@
 ---
 layout: legal
 permalink: /refunds/
-updated: 2026-10-03
+updated: 2026-12-17
 title: "Cancellation & Refunds"
 standfirst: "How CLAT CHAMP Premium passes bought on this website work, and when we refund."
 description: "CLAT CHAMP Premium on the web: prices, one-time passes with no automatic renewal, refunds and delivery of digital access."
 ---
 
-Effective date: **3 October 2026**.
+Effective date: **17 December 2026**.
+
+**Premium passes are not on sale at the moment.** Everything on CLAT CHAMP is free for now, and no one is charged. The terms below apply to any pass bought earlier, and to passes if we offer them again.
 
 ## What you are buying
 

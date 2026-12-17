@@ -1,13 +1,13 @@
 ---
 layout: legal
 permalink: /privacy/
-updated: 2026-10-05
+updated: 2026-12-17
 title: "Privacy Policy"
 standfirst: "How CLAT CHAMP handles information in the app, on this website and when you contact us."
 description: "CLAT CHAMP privacy policy: study data in the app and your browser, free web accounts that save your progress, Apple and Razorpay subscriptions, website hosting, fonts, email support and your choices."
 ---
 
-Effective date: **5 October 2026**.
+Effective date: **17 December 2026**.
 
 ## About this policy
 
@@ -27,13 +27,15 @@ Apple separately handles App Store transactions, device services, backups and an
 
 ## Web accounts and Razorpay payments
 
+Everything on the web portal is free for now, so no payments are being taken. The payment details below apply to any pass bought earlier and to passes if we offer them again.
+
 Practice on the web needs a free account. To create one you give your first name and confirm that you are 18 or older, or that a parent or guardian agrees, and then sign in with Google or with your email address and a one-time code. If you use Google, Google shares your email address with us and may also share your name and profile picture, which our database provider stores with your account; we use your email address and first name, and we do not use your picture. When you sign in with Google, Google’s sign-in button loads on our sign-in page, so Google receives information such as your IP address and browser details, under its own privacy policy.
 
 For each account we store your email address, an account identifier, and your study information: your first name, target CLAT year, preparation stage, preferences, answers, unfinished sets, practice and mock-test history, reading measurements, streaks and achievements. For Premium we also store your purchase records: the plan, status, end date and Razorpay order or subscription identifier. We use this information only to sign you in, save your progress and restore it on any computer where you sign in, run practice and show your progress, provide and restore Premium, prevent misuse, handle support and billing questions, and meet legal obligations. Accounts, study information, subscription records and Premium content are held with our database provider, Supabase, in its Mumbai (India) region. Sign-in codes are emailed from no-reply@clatchamp.com through Resend, our email-sending service, which may process them outside India. Requests from the web version to our account service pass through a relay we run on Cloudflare at api.clatchamp.com. The relay forwards each request to Supabase and we do not store its contents; Cloudflare, which provides the relay’s network and the domain name service for clatchamp.com, processes this traffic under its own privacy policy.
 
 Razorpay processes web payments. You give your payment details to Razorpay, not to us; we do not receive your card, UPI or bank details. Razorpay tells us whether a payment succeeded and the paid period, and may process your contact details, payment information and device data under its own privacy policy, including for fraud prevention and legal compliance. Signing in keeps a session token in your browser so you stay signed in. When Premium is active, the web version also saves Premium practice content in your browser so it keeps working offline.
 
-When you create an account, the web version also records, once, where you came from: the tag on the link you followed (for example “whatsapp”), or the name of the website that linked to us (its name only, not the full address), and the page you arrived on. We use it only to learn which of our channels reach students. It is stored with your account, only we can read it, and it is removed when you delete your account. It uses no cookies; until you create an account, it is held only in this browser’s storage. The first time you open the Premium plans screen, we also record that you did, and which screen you came from, so we can see whether the plans are easy to find. That record is stored and protected in the same way and is removed when you delete your account.
+When you create an account, the web version also records, once, where you came from: the tag on the link you followed (for example “whatsapp”), or the name of the website that linked to us (its name only, not the full address), and the page you arrived on. We use it only to learn which of our channels reach students. It is stored with your account, only we can read it, and it is removed when you delete your account. It uses no cookies; until you create an account, it is held only in this browser’s storage. While passes are on sale, the first time you open the Premium plans screen, we also record that you did, and which screen you came from, so we can see whether the plans are easy to find. That record is stored and protected in the same way and is removed when you delete your account.
 
 If you sign in on a browser that already has progress saved without an account, that progress is added to your account. Signing out removes your study information from that browser; it stays in your account.
 

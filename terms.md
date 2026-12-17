@@ -1,9 +1,9 @@
 ---
 layout: legal
 permalink: /terms/
-updated: 2026-10-03
+updated: 2026-12-17
 title: "Terms of Use — What CLAT Champ Is and Is Not"
-standfirst: "Free to read, an optional one-time Premium pass, and no connection to the Consortium of NLUs or any law school. The rest is detail."
+standfirst: "Free to read, free to practise for now, and no connection to the Consortium of NLUs or any law school. The rest is detail."
 description: "Terms of use for CLAT Champ: an independent CLAT information site and practice app, with no affiliation to the Consortium of NLUs, the NLUs, or any examination body."
 ---
 
@@ -11,7 +11,7 @@ description: "Terms of use for CLAT Champ: an independent CLAT information site 
 online practice portal.** It is not affiliated with, endorsed by, or connected to the
 Consortium of National Law Universities, any National Law University, or any
 other examination or government body. Nothing here is official. The guides are
-free; the only thing for sale is an optional Premium pass for the practice portal.
+free, and for now so is the practice portal. We may later offer an optional paid Premium pass.
 
 By reading the site you accept the terms below. They are short, and written to
 be understood rather than to be impressive.
@@ -41,8 +41,8 @@ search for both.
 ## The practice portal
 
 CLAT CHAMP is an online practice portal that runs in your web browser at
-[clatchamp.com/app](/app/). Some practice is free. The rest needs a Premium
-subscription. Practice questions are original exam-style material written for
+[clatchamp.com/app](/app/). Practice is free for now. If we later offer a paid
+Premium pass, we will say so clearly on the site before you are asked to pay. Practice questions are original exam-style material written for
 preparation; they are not past papers and do not predict your CLAT score or admission.
 
 These terms cover this website, its blog and the practice portal. If we release CLAT CHAMP
@@ -65,6 +65,8 @@ account is for one learner. Sign out when you finish on a shared computer.
 You can delete your account at any time from **Account** in the portal.
 
 ## Premium on the web
+
+Premium passes are not on sale while the practice portal is free, and no one is charged. If we offer them again, or for any pass bought earlier, the following applies.
 
 Web Premium is sold by Aaditya Sharma, trading as CLAT CHAMP, and paid through
 Razorpay, using UPI, cards or net banking. It is a **one-time pass, not a

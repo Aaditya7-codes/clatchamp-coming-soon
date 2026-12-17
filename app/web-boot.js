@@ -50,7 +50,7 @@
     const index=stubs.size?await timeout(account.contentIndex(),10000):[];
     const need=index.filter(x=>stubs.get(x.id)?.v===x.content_version).map(x=>x.id);
     for(let i=0;i<need.length;i+=20){
-     status(`Downloading Premium sets… ${Math.round(i/need.length*100)}%`);
+     status(`Downloading ${globalThis.CLATWebConfig?.freeAccess?'practice':'Premium'} sets… ${Math.round(i/need.length*100)}%`);
      const items=await account.content(need.slice(i,i+20));
      await cachePut(items);items.forEach(apply);
     }

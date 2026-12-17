@@ -171,6 +171,7 @@ a:focus-visible, button:focus-visible, summary:focus-visible { outline: 2px soli
 .plans { margin-top: 40px; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; }
 .plan-top { display: flex; justify-content: space-between; align-items: center; gap: 12px; }
 .tag-best { background: var(--mint); color: #0f3328; font-size: 13px; font-weight: 600; border-radius: 999px; padding: 5px 12px; }
+.plans-one { grid-template-columns: minmax(0, 480px); }
 .plans-note { margin-top: 18px; font-size: 15px; color: var(--muted); }
 .plan { border-radius: 24px; padding: 32px; display: flex; flex-direction: column; gap: 20px; background: var(--card); border: 1px solid var(--line); }
 .plan.pro { background: var(--night); color: var(--night-text); border-color: var(--night); }

@@ -16,7 +16,7 @@
   if(yearEdit)return `<div class="wh-count wh-count-edit" role="group" aria-label="Which CLAT are you taking?">${['2027','2028','2029'].map(y=>`<button data-wh="year" data-year="${y}" aria-pressed="${(profile.examYear||'2027')===y}">${y}</button>`).join('')}<button data-wh="year-cancel" class="wh-x" aria-label="Cancel">✕</button></div>`;
   const today=Date.UTC(now.getFullYear(),now.getMonth(),now.getDate());
   let year=profile.examYear||'2027';
-  if(examDates[year]&&Date.UTC(...examDates[year])<today)year=Object.keys(examDates).find(y=>Date.UTC(...examDates[y])>=today)||String(now.getFullYear()+1);
+  if(examDates[year]&&Date.UTC(...examDates[year])<today)year=Object.keys(examDates).find(y=>Date.UTC(...examDates[y])>=today)||String(Math.max(...Object.keys(examDates).map(Number))+1);   // past the last known exam: the next year, date to be announced
   const d=examDates[year];
   if(!d)return `<button class="wh-count" data-wh="year-edit"><span>CLAT ${esc(year)}<br><small>Date to be announced</small></span><em>Change</em></button>`;
   const days=Math.round((Date.UTC(...d)-today)/DAY),date=new Date(Date.UTC(...d)).toLocaleDateString('en-IN',{weekday:'long',day:'numeric',month:'long',timeZone:'UTC'});
@@ -206,7 +206,7 @@
     ${week(rows,now,icon)}
    </div>
    ${install()}
-   ${premium?`<section class="wh-band"><div><h3>Premium</h3><p>Your Premium subscription is active.</p></div><button class="wh-ghost" data-action="open-premium">Manage</button></section>`:`<section class="wh-band"><div><h3>Premium</h3><p>All 1,000+ questions and 10 full-length mocks.</p></div><div class="wh-band-end"><span>From <b>₹1,499</b></span><button class="wh-violet" data-action="open-premium">See plans</button></div></section>`}
+   ${globalThis.CLATWebConfig?.freeAccess?'':premium?`<section class="wh-band"><div><h3>Premium</h3><p>Your Premium subscription is active.</p></div><button class="wh-ghost" data-action="open-premium">Manage</button></section>`:`<section class="wh-band"><div><h3>Premium</h3><p>All 1,000+ questions and 10 full-length mocks.</p></div><div class="wh-band-end"><span>From <b>₹1,499</b></span><button class="wh-violet" data-action="open-premium">See plans</button></div></section>`}
    ${globalThis.CLATWebSync?.note(icon)||''}</section>`;
  }
  document.addEventListener('click',e=>{
