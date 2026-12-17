@@ -3,7 +3,7 @@ layout: legal
 permalink: /terms/
 updated: 2026-12-17
 title: "Terms of Use — What CLAT Champ Is and Is Not"
-standfirst: "Free to read, free to practise for now, and no connection to the Consortium of NLUs or any law school. The rest is detail."
+standfirst: "Free to read, free to practise, and no connection to the Consortium of NLUs or any law school. The rest is detail."
 description: "Terms of use for CLAT Champ: an independent CLAT information site and practice app, with no affiliation to the Consortium of NLUs, the NLUs, or any examination body."
 ---
 
@@ -11,7 +11,7 @@ description: "Terms of use for CLAT Champ: an independent CLAT information site 
 online practice portal.** It is not affiliated with, endorsed by, or connected to the
 Consortium of National Law Universities, any National Law University, or any
 other examination or government body. Nothing here is official. The guides are
-free, and for now so is the practice portal. We may later offer an optional paid Premium pass.
+free, and so is the practice portal.
 
 By reading the site you accept the terms below. They are short, and written to
 be understood rather than to be impressive.
@@ -41,8 +41,7 @@ search for both.
 ## The practice portal
 
 CLAT CHAMP is an online practice portal that runs in your web browser at
-[clatchamp.com/app](/app/). Practice is free for now. If we later offer a paid
-Premium pass, we will say so clearly on the site before you are asked to pay. Practice questions are original exam-style material written for
+[clatchamp.com/app](/app/). Practice is free. Practice questions are original exam-style material written for
 preparation; they are not past papers and do not predict your CLAT score or admission.
 
 These terms cover this website, its blog and the practice portal. If we release CLAT CHAMP
@@ -60,28 +59,9 @@ time being; your progress then stays in that browser and is added to your
 account when you next sign in.
 
 Keep access to the email address or Google account you sign in with; it is how
-you sign back in and how we identify your progress and any subscription. One
+you sign back in and how we identify your progress. One
 account is for one learner. Sign out when you finish on a shared computer.
 You can delete your account at any time from **Account** in the portal.
-
-## Premium on the web
-
-Premium passes are not on sale while the practice portal is free, and no one is charged. If we offer them again, or for any pass bought earlier, the following applies.
-
-Web Premium is sold by Aaditya Sharma, trading as CLAT CHAMP, and paid through
-Razorpay, using UPI, cards or net banking. It is a **one-time pass, not a
-subscription**: ₹1,499 for 3 months of access or ₹1,999 for 1 year, including any
-applicable taxes. Access starts when your payment is confirmed and lasts for the
-period you chose. Nothing renews automatically and we do not store your payment
-details. Refunds are covered by our [Cancellation & Refunds policy](/refunds/).
-
-To buy Premium you need an account. Purchases are for a parent or guardian, or for
-learners aged 18 or over. A pass is for one learner’s personal study. Please don’t
-share or resell access, or copy, scrape or republish the practice material.
-
-If you buy another pass while Premium is still active, the new period starts when
-the current one ends. We may change prices for future purchases; a change never
-affects a pass you have already paid for.
 
 ## Using what is here
 
@@ -132,6 +112,6 @@ subject to the jurisdiction of the courts of India.
 
 **[contact@clatchamp.com](mailto:contact@clatchamp.com)** for anything about the
 site, including corrections. **[support@clatchamp.com](mailto:support@clatchamp.com)**
-for your account or a payment. See also our [Contact page](/contact/).
+for your account. See also our [Contact page](/contact/).
 **[privacy@clatchamp.com](mailto:privacy@clatchamp.com)** for privacy questions
 — see our [Privacy Policy](/privacy/).

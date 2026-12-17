@@ -122,14 +122,14 @@
    html=`${close}<h2 id="wa-title">Your account</h2><p class="wa-email">${esc(auth.email())}</p>
    <p class="wa-sync wa-sync-${st.state}">${esc(sync.text())}</p>
    ${st.state==='stale'?'<button type="button" class="cs-primary" data-web-reload>Reload to combine progress</button>':''}
-   ${free()?'<h3>Free access</h3><p>Everything on CLAT Champ is free for now: every set, every mock and Question of the Day. No payment needed.</p>':`<h3>Premium</h3>
+   ${free()?'<h3>Free access</h3><p>Everything on CLAT Champ is free: all sets, all mocks and Question of the Day.</p>':`<h3>Premium</h3>
    ${now?`<div class="pm-active">✓ Premium active · ${esc(plans[now.plan]?.label||'')}</div><p>${now.cancel_at_cycle_end||now.status==='cancelled'?'Ends':'Renews'} on ${date(now.current_end)}.</p>`:'<p>No active Premium on this account.</p>'}`}
    ${err}${note}
    ${renew?`<button type="button" class="cs-text-button" data-wa="cancel" ${dis}>Cancel automatic renewal</button>`:''}
    ${free()?'':`<button type="button" class="cs-text-button" data-wa="refresh" ${dis}>Refresh Premium status</button>`}
    <button type="button" class="cs-text-button" data-wa="signout" ${dis}>Sign out of this browser</button>
    <button type="button" class="cs-text-button wa-danger" data-wa="delete-ask" ${dis}>Delete my account</button>
-   <p class="wa-small">Signing out removes your progress from this browser; it stays in your account. Billing questions: <a href="mailto:support@clatchamp.com">support@clatchamp.com</a> · <a href="/refunds/">Cancellation &amp; refunds</a></p>`;
+   <p class="wa-small">Signing out removes your progress from this browser; it stays in your account. ${free()?'Questions':'Billing questions'}: <a href="mailto:support@clatchamp.com">support@clatchamp.com</a>${free()?'':' · <a href="/refunds/">Cancellation &amp; refunds</a>'}</p>`;
   }
   if(step==='delete'){
    const renew=renewing();
@@ -216,7 +216,7 @@
  // ------------------------------------------------------------------ CLATPremium interface
  function controls(){
   const priceButtons=Object.keys(plans).map(p=>`<button class="pm-plan" data-practice="premium-plan" data-product="${productIds[p]}" aria-pressed="${selected===p}" ${busy?'disabled':''}><span>${plans[p].label}<small>${plans[p].note}</small></span><strong>${esc(cfg.prices?.[p])}</strong></button>`).join('');
-  if(configured&&free())return auth.signedIn()?`<div class="pm-active">✓ Everything is free</div><p class="pm-billing">Every set and every mock is open on your account. No payment needed.</p>`:`<p class="pm-billing">Everything on CLAT Champ is free with an account.</p><button class="cs-primary" data-web-account>Sign in to open everything</button>`;
+  if(configured&&free())return auth.signedIn()?`<div class="pm-active">✓ Everything is free</div><p class="pm-billing">Every set and every mock is included.</p>`:`<p class="pm-billing">Everything on CLAT Champ is free with an account.</p><button class="cs-primary" data-web-account>Sign in to open everything</button>`;
   if(configured&&hasAccess()&&(daysLeft()>30||!payOpen())){const now=active()[0];return `<div class="pm-active">✓ Premium active · All five subjects</div><p class="pm-billing">${now.cancel_at_cycle_end||now.status==='cancelled'?'Ends':'Renews'} on ${date(now.current_end)}.</p><button class="cs-text-button" data-web-account>Manage account</button>`;}
   if(!configured||!payOpen())return `<div class="pm-plans" role="group" aria-label="Premium passes">${priceButtons}</div><button class="cs-primary" disabled>Premium opens shortly</button><p class="pm-billing">We’re finishing secure payments for Premium. Everything free — one full set per subject, Mock 1 and Question of the Day — works now.</p>`;
   planSeen();
@@ -239,7 +239,7 @@
    if(action==='premium-refresh'){refresh().catch(e=>{message=e.message;notify();});}
   }};
  // Settings shows this summary; the full policy lives on the website.
- if(globalThis.CLATInfo)globalThis.CLATInfo.privacy=()=>`<div class="st-policy"><p>You can practise without an account; your profile and progress then stay in this browser.</p><p>If you create an account, we store your email address, your profile (name, target year and preparation stage) and your practice progress with our database provider, so you can continue on any computer. For Premium we also store your subscription status. Razorpay processes payments; we never receive your card or UPI details.</p><p>You can delete your account and its saved progress at any time from <b>Account</b>.</p><p><a href="/privacy/">Read the full Privacy Policy</a> · <a href="/terms/">Terms</a> · <a href="/refunds/">Cancellation &amp; refunds</a></p></div>`;
+ if(globalThis.CLATInfo)globalThis.CLATInfo.privacy=()=>`<div class="st-policy"><p>You can practise without an account; your profile and progress then stay in this browser.</p><p>If you create an account, we store your email address, your profile (name, target year and preparation stage) and your practice progress with our database provider, so you can continue on any computer.${free()?'':' For Premium we also store your subscription status. Razorpay processes payments; we never receive your card or UPI details.'}</p><p>You can delete your account and its saved progress at any time from <b>Account</b>.</p><p><a href="/privacy/">Read the full Privacy Policy</a> · <a href="/terms/">Terms</a>${free()?'':' · <a href="/refunds/">Cancellation &amp; refunds</a>'}</p></div>`;
  globalThis.CLATWebAccount={configured,hasAccess,refresh,signedIn:auth.signedIn,
   contentIndex:()=>auth.api('/rest/v1/content_items?select=id,content_version'),
   content:ids=>auth.api('/rest/v1/content_items?select=id,kind,content_version,payload&id=in.('+ids.map(encodeURIComponent).join(',')+')'),

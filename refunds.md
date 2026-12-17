@@ -2,6 +2,7 @@
 layout: legal
 permalink: /refunds/
 updated: 2026-12-17
+sitemap: false
 title: "Cancellation & Refunds"
 standfirst: "How CLAT CHAMP Premium passes bought on this website work, and when we refund."
 description: "CLAT CHAMP Premium on the web: prices, one-time passes with no automatic renewal, refunds and delivery of digital access."
