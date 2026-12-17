@@ -1,10 +1,10 @@
 ---
-title: "CLAT 2027 Marking Scheme: +1, −0.25 and Tie-Breaks"
-standfirst: "How a CLAT score is calculated, what different attempt patterns are worth, and how ties are broken. With a score calculator."
-description: "CLAT 2027 UG marking: +1 for a right answer, −0.25 for a wrong one, 0 if unanswered. Score calculator, worked examples and the tie-break order."
+title: "CLAT Marking Scheme: Score Calculator, +1, −0.25 and Tie-Breaks"
+standfirst: "Enter your right and wrong answers to see your CLAT score, then see what 90%, 80% and 70% accuracy are worth and how ties are broken."
+description: "Free CLAT score calculator: enter right and wrong answers to get your score. +1 and −0.25 explained, worked examples at 90%, 80% and 70% accuracy, and the tie-break order."
 section: "Exam basics"
 order: 11
-last_modified_at: 2026-10-10
+last_modified_at: 2026-12-17
 checked: 2026-10-10
 answer_q: "How is the CLAT UG paper marked?"
 answer: "CLAT UG has **120 questions of one mark each**. A right answer earns **+1**, a wrong answer costs **−0.25**, and an unanswered question scores **0**, so the maximum is 120. **Score = correct answers − 0.25 × wrong answers.** Every section is marked the same way."
