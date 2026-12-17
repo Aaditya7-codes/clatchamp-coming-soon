@@ -17,7 +17,7 @@ layout: default
       <time datetime="{{ page.date | date_to_xmlschema }}">{{ page.date | date: "%-d %B %Y" }}</time>
       {% if page.last_modified_at %} · Updated <time datetime="{{ page.last_modified_at | date_to_xmlschema }}">{{ page.last_modified_at | date: "%-d %B %Y" }}</time>{% elsif page.verified %} · Last verified {{ page.verified | date: "%-d %B %Y" }}{% endif %}
     </p>
-    <p class="hubline">Part of the <a href="{{ '/clat-2027/' | relative_url }}">CLAT 2027 guide</a></p>
+    {% if page.hub == "2028" %}<p class="hubline">Part of the <a href="{{ '/clat-2028/' | relative_url }}">CLAT 2028 guide</a></p>{% else %}<p class="hubline">Part of the <a href="{{ '/clat-2027/' | relative_url }}">CLAT 2027 guide</a></p>{% endif %}
   </header>
 
   {% if page.answer %}
