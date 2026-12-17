@@ -4,7 +4,7 @@ permalink: /privacy/
 updated: 2026-12-17
 title: "Privacy Policy"
 standfirst: "How CLAT CHAMP handles information in the app, on this website and when you contact us."
-description: "CLAT CHAMP privacy policy: study data in the app and your browser, free web accounts that save your progress, Apple purchases in the app, website hosting, fonts, email support and your choices."
+description: "CLAT CHAMP privacy policy: study data in the app and your browser, free web accounts that save your progress, website hosting, fonts, email support and your choices."
 ---
 
 Effective date: **17 December 2026**.
@@ -18,12 +18,6 @@ This policy covers the CLAT CHAMP iPhone app, the CLAT CHAMP web version at clat
 The app stores your optional name, target CLAT year, preparation stage, preferences, answers, unfinished sets, practice and mock-test history, reading measurements, streaks and achievements on your device. It uses this information to run practice sessions, recommend sets, calculate results and display progress. You can use the app without creating an account or supplying your name.
 
 On the web, practice needs a free account, and the web version saves this study information to your account so you can continue on any computer where you sign in; see “Web accounts” below. If the sign-in service cannot be reached, the web version may let you practise without an account for the time being. It then keeps the information in your browser’s storage on that computer only, and adds it to your account the next time you sign in. The iPhone app does not send your profile or study history to a CLAT CHAMP server. Neither version includes advertising, third-party analytics or cross-app tracking. It does not request access to your contacts, location, camera or microphone.
-
-## Apple purchases
-
-Apple handles subscription payments and payment details. The app uses Apple’s StoreKit service to check verified transaction and subscription information, such as the product purchased, transaction identifiers, expiry and refund status, to grant or restore Premium access. This information is checked in the app; the current app does not send it to a CLAT CHAMP server. We do not receive your card details.
-
-Apple separately handles App Store transactions, device services, backups and any diagnostics you choose to share under Apple’s policies. Restoring purchases restores eligible Premium access, not your study history. Deleting the app does not cancel a subscription; manage or cancel it in your Apple subscription settings.
 
 ## Web accounts
 
@@ -67,7 +61,7 @@ We keep your web account, the study information saved to it while your account i
 
 You can use practice without providing your name and can stop using the app or website at any time. To request access to, correction of or deletion of information you have sent us, or to raise a privacy concern, email privacy@clatchamp.com. You may also ask to withdraw consent where our processing relies on it; this does not affect prior lawful processing. We may need proportionate information to verify a request. We will respond in accordance with applicable law.
 
-Your available rights depend on applicable law and may include a right to complain to the relevant authority. We cannot change Apple’s payment records or another provider’s independently held information; requests about those records should also be directed to that provider.
+Your available rights depend on applicable law and may include a right to complain to the relevant authority. We cannot change information that another provider holds independently; requests about it should also be directed to that provider.
 
 ## Students and younger users
 
@@ -83,7 +77,6 @@ We will update this policy when our practices change and revise the date shown h
 
 ## Provider privacy information
 
-- [Apple Privacy Policy](https://www.apple.com/legal/privacy/)
 - [Cloudflare Privacy Policy](https://www.cloudflare.com/privacypolicy/)
 - [GitHub General Privacy Statement](https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement)
 - [Google Privacy Policy](https://policies.google.com/privacy)
