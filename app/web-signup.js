@@ -54,7 +54,7 @@
  function render(){
   const up=mode==='signup',dis=busy?'disabled':'';
   const err=error?`<p class="su-error" role="alert">${esc(error)}</p>`:'';
-  const gets=`<ul class="su-gets"><li><b>Reading speed and accuracy</b> tracked after every set</li><li><b>Free practice</b> in all five subjects, plus a full-length mock</li><li><b>Your progress saved</b> on any computer you sign in to</li></ul>`;
+  const gets=`<ul class="su-gets"><li><b>Reading speed and accuracy</b> tracked after every set</li><li><b>Every practice set</b> in all five sections, and all 10 full-length mocks</li><li><b>Your progress saved</b> on any computer you sign in to</li></ul>`;
   let card;
   if(step==='code'){
    card=`<h2>Check your inbox</h2><p class="su-sub">We sent a 6-digit code to <b>${esc(email)}</b>. It expires in 10 minutes. If it isn’t there, look in Spam or Promotions.</p>
@@ -62,7 +62,7 @@
     ${err}<button class="su-primary" ${dis}>${busy?'Checking…':up?'Create my account':'Sign in'}</button></form>
     <p class="su-small"><button type="button" class="su-link" data-su="back">Use a different email</button> · <button type="button" class="su-link" data-su="resend" ${dis}>Send a new code</button></p>`;
   }else{
-   card=`<h2>${up?'Sign up free':'Sign in'}</h2><p class="su-sub">${up?'No card needed.':'Use the same Google account or email you signed up with.'}</p>
+   card=`<h2>${up?'Sign up free':'Sign in'}</h2><p class="su-sub">${up?'It takes a few seconds.':'Use the same Google account or email you signed up with.'}</p>
     ${up?`<label class="su-consent"><input type="checkbox" id="su-consent" ${consent?'checked':''} ${dis}><span>I’m 18 or older, or my parent or guardian agrees to me creating this account. I accept the <a href="/terms/" target="_blank" rel="noopener">Terms</a> and <a href="/privacy/" target="_blank" rel="noopener">Privacy Policy</a>.</span></label>`:''}
     ${inApp?'':auth.google&&!busy&&(!up||consent)?'<div class="su-gsi" id="su-gsi"></div>':(auth.google?`<button type="button" class="su-google" data-su="google" ${dis}>${G}${up?'Sign up with Google':'Sign in with Google'}</button>`:'')}
     ${inApp?'':'<p class="su-or"><span>or with your email</span></p>'}
@@ -73,9 +73,9 @@
     <p class="su-swap">${up?'Already have an account? <button type="button" class="su-link" data-su="mode">Sign in</button>':'New to CLAT Champ? <button type="button" class="su-link" data-su="mode">Create a free account</button>'}</p>`;
   }
   const guest=offline?`<div class="su-offline" role="status"><p><b>We can’t reach the sign-in server right now.</b> You can practise without an account for now. Your progress is kept in this browser and added to your account when you sign in.</p><button type="button" class="su-secondary" data-su="guest">Practise without an account for now</button></div>`:'';
-  page.innerHTML=`<header class="su-bar"><a class="su-brand" href="/"><img src="brand-icon.png" alt="" width="28" height="28">CLAT CHAMP</a></header>
+  page.innerHTML=`<header class="su-bar"><a class="su-brand" href="/"><img src="brand-icon.png" alt="" width="30" height="30">CLAT Champ</a><a class="su-back" href="/practice/">Try a free set first</a></header>
    <main class="su-main"><div class="su-copy"><h1>${up?'Create your <em>free account.</em>':'Welcome <em>back.</em>'}</h1>
-   <p class="su-lede">${up?'It takes a few seconds, and your progress follows you to any computer.':'Sign in to pick up where you left off.'}</p>${gets}</div>
+   <p class="su-lede">${up?'Everything on CLAT Champ is free. An account saves your progress, so it follows you to any computer.':'Sign in to pick up where you left off.'}</p>${gets}${up?'<p class="su-try">Not ready to sign up? <a href="/practice/">Try a practice set without an account</a>.</p>':''}</div>
    <div class="su-card">${card}</div></main>${guest}`;
   const gsi=page.querySelector('#su-gsi');
   if(gsi)auth.renderGoogle(gsi,(e,d)=>{if(e){error=e.status===400||e.status===401?'Google sign-in didn’t complete. Please try again.':e.message;render();return;}finish(d);})
@@ -112,6 +112,7 @@
  function gate(){
   return new Promise(resolve=>{
    resolveGuest=resolve;
+   if(!document.querySelector('link[data-su-font]')){const f=document.createElement('link');f.rel='stylesheet';f.href='/assets/mulish/fonts.css';f.dataset.suFont='';document.head.append(f);}
    page=document.createElement('section');page.className='su-page';page.setAttribute('aria-label',mode==='signup'?'Create your free account':'Sign in');
    document.body.append(page);
    page.addEventListener('click',e=>{const b=e.target.closest('[data-su]');if(b&&b.tagName!=='FORM'){e.preventDefault();action(b.dataset.su);}});

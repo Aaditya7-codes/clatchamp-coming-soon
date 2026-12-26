@@ -37,6 +37,7 @@ Enter how many questions you got right and wrong in a mock. The calculator appli
   if(!r||!w||!s||!n)return;
   function num(el){var v=parseInt(el.value,10);return isNaN(v)||v<0?0:v}
   function run(){
+    if([r,w].some(x=>x.value===''||!x.validity.valid)){s.textContent='–';n.textContent='Enter a whole number from 0 to 120 in each box.';return}
     var a=num(r),b=num(w),t=a+b;
     if(t>120){n.textContent='A paper has 120 questions: right plus wrong cannot be more than 120.';s.textContent='–';return}
     var score=a-0.25*b;

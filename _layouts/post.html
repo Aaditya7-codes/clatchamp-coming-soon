@@ -8,7 +8,7 @@ layout: default
 {"@type":"ListItem","position":3,"name":{{ page.title | jsonify }},"item":"{{ page.url | absolute_url }}"}]}
 </script>
 <article class="post">
-  <a class="backlink" href="{{ '/blog/' | relative_url }}"><span aria-hidden="true">&#8592;</span> All posts</a>
+  <a class="backlink" href="{{ '/blog/' | relative_url }}"><span aria-hidden="true">&#8592;</span> All guides</a>
   <header class="post-head">
     <span class="cat">{{ page.section }}</span>
     <h1>{{ page.title }}</h1>
@@ -17,7 +17,7 @@ layout: default
       <time datetime="{{ page.date | date_to_xmlschema }}">{{ page.date | date: "%-d %B %Y" }}</time>
       {% if page.last_modified_at %} · Updated <time datetime="{{ page.last_modified_at | date_to_xmlschema }}">{{ page.last_modified_at | date: "%-d %B %Y" }}</time>{% elsif page.verified %} · Last verified {{ page.verified | date: "%-d %B %Y" }}{% endif %}
     </p>
-    {% if page.hub == "2028" %}<p class="hubline">Part of the <a href="{{ '/clat-2028/' | relative_url }}">CLAT 2028 guide</a></p>{% else %}<p class="hubline">Part of the <a href="{{ '/clat-2027/' | relative_url }}">CLAT 2027 guide</a></p>{% endif %}
+    {% if page.hub == "2028" %}<p class="hubline">Part of the <a href="{{ '/clat-2028/' | relative_url }}">CLAT 2028 guide</a></p>{% else %}<p class="hubline">Exam details refer to the <a href="/clat-2027/">2027 cycle</a>. Preparing for the next paper? See the <a href="/clat-2028/">CLAT 2028 guide</a>.</p>{% endif %}
   </header>
 
   {% if page.answer %}
@@ -35,18 +35,34 @@ layout: default
 
   <div class="prose">{{ content }}</div>
 
+  {% assign tip = site.data.study_tasks[page.slug] %}{% if tip %}<aside class="task"><h2>{{ tip.title }}</h2><p>{{ tip.body }}</p></aside>{% endif %}
+  {% assign slug = page.slug %}{% assign sec = "" %}{% assign secname = "" %}
+  {% if slug contains "legal" %}{% assign sec = "legal" %}{% assign secname = "Legal Reasoning" %}
+  {% elsif slug contains "english" or slug contains "reading" %}{% assign sec = "english" %}{% assign secname = "English Language" %}
+  {% elsif slug contains "gk" or slug contains "current-affairs" or slug contains "newspaper" %}{% assign sec = "gk" %}{% assign secname = "Current Affairs & GK" %}
+  {% elsif slug contains "logical" %}{% assign sec = "logical" %}{% assign secname = "Logical Reasoning" %}
+  {% elsif slug contains "quant" or slug contains "maths" %}{% assign sec = "quant" %}{% assign secname = "Quantitative Techniques" %}{% endif %}
   <aside class="post-cta" aria-label="Practise with CLAT Champ">
-    <p><strong>Practise for CLAT, free.</strong> Passage-based sets for all five sections, full-length mocks and a question every day — online, on your laptop.</p>
-    <a class="btn-primary" href="{{ '/app/' | relative_url }}?src=blog&amp;utm_campaign={{ page.slug | slice: 0, 55 }}">Try today’s question <span aria-hidden="true">&#8594;</span></a>
+    {% if sec != "" %}<p><strong>Try a {{ secname }} set, free.</strong> One passage, five questions and an explanation for every answer. No sign-up needed.</p>
+    <a class="btn-primary" href="{{ '/practice/' | relative_url }}?section={{ sec }}&amp;src=blog">Start the {{ secname }} set <span aria-hidden="true">&#8594;</span></a>
+    {% else %}<p><strong>Practise for CLAT, free.</strong> Pick any section and try a passage with five questions and explanations. No sign-up needed.</p>
+    <a class="btn-primary" href="{{ '/practice/' | relative_url }}?src=blog">Try a free practice set <span aria-hidden="true">&#8594;</span></a>{% endif %}
   </aside>
 
-  {% assign rel = site.posts | where_exp: "p", "p.url != page.url" %}
-  {% assign same = rel | where: "section", page.section %}
-  {% if same.size > 0 %}
+  {% comment %}Related: same section, CLAT 2028 guides first, and 2027-only or fee pages only when this page is itself one of them.{% endcomment %}
+  {% assign is_old = false %}{% if page.slug contains "2027" or page.slug contains "fee" %}{% assign is_old = true %}{% endif %}
+  {% assign same = site.posts | where: "section", page.section %}
+  {% assign picks = "" | split: "" %}
+  {% for p in same %}{% if p.url != page.url and p.hub == "2028" %}{% assign picks = picks | push: p %}{% endif %}{% endfor %}
+  {% for p in same %}{% if p.url != page.url and p.hub != "2028" %}
+    {% assign p_old = false %}{% if p.slug contains "2027" or p.slug contains "fee" %}{% assign p_old = true %}{% endif %}
+    {% if p_old == false or is_old %}{% assign picks = picks | push: p %}{% endif %}
+  {% endif %}{% endfor %}
+  {% if picks.size > 0 %}
   <section class="related">
     <h2>Related</h2>
     <ul>
-      {% for p in same limit: 4 %}
+      {% for p in picks limit: 4 %}
       <li><a href="{{ p.url | relative_url }}">{{ p.title }}</a>{% if p.standfirst %}<span>{{ p.standfirst | truncate: 96 }}</span>{% endif %}</li>
       {% endfor %}
     </ul>

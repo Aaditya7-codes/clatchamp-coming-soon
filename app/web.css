@@ -373,3 +373,42 @@ html,body{background:#191625}
 .su-inapp-go .su-secondary{flex:1;min-width:140px;text-align:center;text-decoration:none;display:inline-flex;align-items:center;justify-content:center}
 .su-inapp .su-input{margin-top:12px}
 .su-inapp-go .su-secondary{margin-top:0}
+
+/* ---------------------------------------------------------------- sign-up gate: light theme (Dec 2026)
+   Matches the public site (light surfaces, violet #5b3fe0, Mulish) so the step from clatchamp.com
+   into sign-up doesn't jump to a dark screen. Overrides the dark rules above; the portal itself is unchanged. */
+.su-page{background:#fff;color:#211b3d;font-family:Mulish,-apple-system,BlinkMacSystemFont,"Segoe UI",system-ui,sans-serif}
+.su-bar{border-bottom:1px solid #e6e3f2;padding:16px 28px;justify-content:space-between;gap:16px}
+.su-brand{color:#211b3d;letter-spacing:-.01em;font-size:19px;font-weight:800}
+.su-back{color:#5035cb;font-weight:700;font-size:15px;text-decoration:none}
+.su-back:hover{text-decoration:underline}
+.su-copy h1{color:#211b3d;font-weight:900;letter-spacing:-.035em}
+.su-copy h1 em{color:#5b3fe0}
+.su-lede,.su-gets{color:#57546c}
+.su-gets li::before{border-color:#1d8a5e}
+.su-gets b{color:#211b3d;font-weight:800}
+.su-card{background:#f4f2ff;border:1px solid #e6e3f2;border-radius:22px}
+.su-card h2{color:#211b3d;font-weight:900;letter-spacing:-.02em}
+.su-sub,.su-hint,.su-card label.su-consent,.su-or,.su-swap,.su-small{color:#57546c}
+.su-card label{font-weight:700;color:#211b3d}
+.su-input,.su-code{background:#fff;border:1px solid #d6d2e8;color:#211b3d}
+.su-input::placeholder{color:#8c88a3}
+.su-input:focus,.su-code:focus{border-color:#5b3fe0;box-shadow:0 0 0 3px rgba(91,63,224,.18)}
+.su-consent input{accent-color:#5b3fe0}
+.su-consent a,.su-link{color:#5035cb}
+.su-google{border:1px solid #d6d2e8}
+.su-or::before,.su-or::after{background:#e6e3f2}
+.su-primary{background:#5b3fe0;border-radius:12px;font-weight:800;box-shadow:0 3px #4025b1}
+.su-primary:hover{background:#452ac4}
+.su-secondary{color:#5035cb;border:1px solid #cfc6ff;background:#fff;border-radius:12px;font-weight:800}
+.su-error{color:#a63b2a}
+.su-swap{border-top:1px solid #e6e3f2}
+.su-offline p{border-color:#ecd3a5;background:#fff7e8;color:#6b4a12}
+.su-inapp{border-color:#e6e3f2;background:#fff}
+.su-inapp p{color:#3a3656}
+.su-page :focus-visible{outline:3px solid #e9892e;outline-offset:3px}
+.su-try{margin:22px 0 0;padding:16px 18px;border-radius:14px;background:#e6f6ee;color:#234536;font-size:15px}
+.su-try a{color:#13603f;font-weight:800}
+@media (max-width:900px){.su-bar{padding:14px 16px}}
+.su-gets li{display:block;position:relative;padding-left:26px}
+.su-gets li::before{position:absolute;left:2px;top:3px;margin:0}

@@ -3,51 +3,36 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#191625">
-  <meta name="color-scheme" content="dark">
+  <meta name="theme-color" content="#ffffff">
+  <meta name="color-scheme" content="light">
   <title>Page not found — CLAT Champ</title>
   <meta name="description" content="That page isn’t here. Head back to CLAT Champ, or start practising on CLAT Champ.">
   <meta name="robots" content="noindex">
   <link rel="icon" type="image/png" sizes="48x48" href="/assets/brand/favicon-48.png">
 <link rel="apple-touch-icon" sizes="180x180" href="/assets/brand/apple-touch-icon.png">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap">
   <link rel="stylesheet" href="/styles.css">
   <!-- Cloudflare Web Analytics: cookie-free visit counter, public pages only -->
   <script defer type="module" src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "f8fb692c1bd7432ab5c9764d3b5cc06c"}'></script>
 </head>
 <body>
   <div class="shell">
-    <header class="masthead">
-      <a class="brand" href="/" aria-label="CLAT Champ home">
-        <img class="brand-logo" src="/assets/brand/logo-128.png" width="34" height="34" alt="">
-        <span class="nm">CLAT Champ</span>
-      </a>
-      <nav class="nav" aria-label="Main">
-        <a href="/">Home</a>
-        <a href="/blog/">Blog</a>
-        <a class="chip-app" href="/app/">Start practising <span aria-hidden="true">&#8594;</span></a>
-      </nav>
-    </header>
+    <header class="masthead"><a class="brand" href="/"><img class="brand-logo" alt="" src="/assets/brand/logo-128.png">CLAT Champ</a>
+<button class="nav-toggle" aria-expanded="false" aria-controls="nav">Menu</button>
+<nav id="nav" class="nav" aria-label="Main"><a href="/#practice">Practice</a><a href="/app/#/mocks">Mock tests</a><a href="/clat-2028/">CLAT 2028</a><a href="/blog/">Guides</a><a href="/speed-test/">Speed test</a><a class="chip-app" href="/app/">Sign in</a></nav></header>
+<script>
+(()=>{const toggle=document.querySelector('.nav-toggle'),n=document.getElementById('nav');toggle.onclick=()=>toggle.setAttribute('aria-expanded',n.classList.toggle('open'));for(const a of n.querySelectorAll('a'))if(a.getAttribute('href')===location.pathname)a.className='on';try{if(JSON.parse(localStorage.getItem('clat-web-session-v1')||'null')?.refresh_token)n.querySelector('.chip-app').textContent='Open dashboard'}catch{}})()
+</script>
 
     <main>
       <section class="nf" aria-labelledby="headline">
         <p class="t-eyebrow rise r1">Error 404</p>
-        <h1 id="headline" class="rise r2">This page took a detour.</h1>
-        <p class="rise r2">The link you followed doesn’t exist. Check the address for a typo, or head back to the start.</p>
+        <h1 id="headline" class="rise r2">Page not found</h1>
+        <p class="rise r2">The link you followed doesn’t exist. Try the <a href="/blog/">guide library</a> or <a href="/#practice">pick a practice section</a>.</p>
         <p class="rise r3"><a class="home-link" href="/"><span aria-hidden="true">&#8592;</span> Back to CLAT Champ</a></p>
       </section>
     </main>
 
-    <footer>
-      <span>© 2026 CLAT Champ</span>
-      <nav class="foot-nav" aria-label="Site information">
-        <a href="/privacy/">Privacy</a>
-        <a href="/terms/">Terms</a>
-        <a href="mailto:contact@clatchamp.com">Contact</a>
-      </nav>
-    </footer>
+    <footer><span>© 2026 CLAT Champ</span><nav class="foot-nav" aria-label="Site information"><a href="/clat-2027/">2027 archive</a><a href="/blog/clat-marking-scheme/#clat-calc">Score calculator</a><a href="/privacy/">Privacy</a><a href="/terms/">Terms</a><a href="/contact/">Contact</a></nav></footer>
   </div>
 </body>
 </html>

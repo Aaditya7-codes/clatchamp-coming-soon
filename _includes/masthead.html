@@ -1,14 +1,6 @@
-<header class="masthead">
-  <a class="brand" href="{{ '/' | relative_url }}" aria-label="CLAT Champ home">
-    <img class="brand-logo" src="/assets/brand/logo-128.png" width="34" height="34" alt="">
-    <span class="nm">CLAT Champ</span>
-  </a>
-  <nav class="nav" aria-label="Main">
-    <a class="nav-home" href="{{ '/' | relative_url }}"{% if page.url == '/' %} class="on" aria-current="page"{% endif %}>Home</a>
-    <a href="{{ '/clat-2028/' | relative_url }}"{% if page.url == '/clat-2028/' %} class="on" aria-current="page"{% endif %}>CLAT 2028 guide</a>
-    <a href="{{ '/clat-2027/' | relative_url }}"{% if page.url == '/clat-2027/' %} class="on" aria-current="page"{% endif %}>CLAT 2027 guide</a>
-    <a href="{{ '/blog/' | relative_url }}"{% if page.url contains '/blog' %} class="on" aria-current="page"{% endif %}>Blog</a>
-    <a href="{{ '/speed-test/' | relative_url }}"{% if page.url contains '/speed-test' %} class="on" aria-current="page"{% endif %}>Speed test</a>
-    <a class="chip-app" href="{{ '/app/' | relative_url }}">Start practising <span aria-hidden="true">&#8594;</span></a>
-  </nav>
-</header>
+<header class="masthead"><a class="brand" href="/"><img class="brand-logo" alt="" src="/assets/brand/logo-128.png">CLAT Champ</a>
+<button class="nav-toggle" aria-expanded="false" aria-controls="nav">Menu</button>
+<nav id="nav" class="nav" aria-label="Main"><a href="/practice/">Practice</a><a href="/app/#/mocks">Mock tests</a><a href="/clat-2028/">CLAT 2028</a><a href="/blog/">Guides</a><a href="/speed-test/">Speed test</a><a class="chip-app" href="/app/">Sign in</a></nav></header>
+<script>
+(()=>{const toggle=document.querySelector('.nav-toggle'),n=document.getElementById('nav');toggle.onclick=()=>toggle.setAttribute('aria-expanded',n.classList.toggle('open'));for(const a of n.querySelectorAll('a'))if(a.getAttribute('href')===location.pathname)a.className='on';try{if(JSON.parse(localStorage.getItem('clat-web-session-v1')||'null')?.refresh_token)n.querySelector('.chip-app').textContent='Open dashboard'}catch{}})()
+</script>

@@ -1,12 +1,12 @@
 ---
 title: "CLAT Registration: Dates, Fees and the Form, Step by Step"
-standfirst: "Applications for CLAT 2027 close on 31 October 2026 at 11:59 p.m. The fee is ₹4,000, or ₹3,500 for SC, ST, BPL and PwD candidates."
-description: "Applications for CLAT 2027 close on 31 October 2026 at 11:59 p.m. The fee is ₹4,000, or ₹3,500 for SC, ST, BPL and PwD candidates."
+standfirst: "Applications for CLAT 2027 closed on 31 October 2026 at 11:59 p.m. The fee was ₹4,000, or ₹3,500 for SC, ST, BPL and PwD candidates."
+description: "Applications for CLAT 2027 closed on 31 October 2026 at 11:59 p.m. The fee was ₹4,000, or ₹3,500 for SC, ST, BPL and PwD candidates."
 section: "Admissions"
 order: 3
 last_modified_at: 2026-09-18
 ---
-**CLAT 2027 applications close on 31 October 2026 at 11:59 p.m.** The form is submitted online through the Consortium of NLUs website, and complete the form, payment and final submission before the deadline.
+**CLAT 2027 registration has closed.** Use the steps below to understand the previous cycle. Check the new notification before preparing an application for 2028.
 
 ## The fee
 

@@ -5,7 +5,7 @@
   },
   "how-to-start-preparing-for-clat": {
     "title": "Your first month of CLAT preparation",
-    "summary": "Turn \u201cwhere do I start?\u201d into a practical study plan."
+    "summary": "Turn “where do I start?” into a practical study plan."
   },
   "how-to-analyse-a-clat-mock-test": {
     "title": "Make your next mock count",
@@ -29,7 +29,7 @@
   },
   "what-is-legal-reasoning-in-clat": {
     "title": "What is legal reasoning in CLAT?",
-    "summary": "Learn how to apply a passage\u2019s rules to the facts."
+    "summary": "Learn how to apply a passage’s rules to the facts."
   },
   "what-is-logical-reasoning-in-clat": {
     "title": "What is logical reasoning in CLAT?",
@@ -144,8 +144,8 @@
     "summary": "Prepare for the timings and practical details."
   },
   "when-will-clat-result-be-declared": {
-    "title": "When will CLAT results be declared?",
-    "summary": "Understand what has been announced and where to check."
+    "title": "CLAT 2027 results and scorecards",
+    "summary": "Where to find your official result and how to read it before counselling."
   },
   "clat-score-vs-rank": {
     "title": "How does your score become a rank?",
@@ -158,5 +158,29 @@
   "clat-counselling-process": {
     "title": "CLAT counselling, round by round",
     "summary": "Understand the process after your results arrive."
+  },
+  "clat-2027-admit-card": {
+    "title": "CLAT 2027 admit card and exam records",
+    "summary": "How to check the details on your hall ticket and keep the right records for admission."
+  },
+  "clat-2027-important-dates": {
+    "title": "CLAT 2027 dates and admission notices",
+    "summary": "The examination is over. Use the official admission notices to check your next deadline."
+  },
+  "clat-study-plan-last-60-days": {
+    "title": "A 60-day CLAT study plan",
+    "summary": "Count backwards from your exam date. Use your mock results to decide how much time each section needs."
+  },
+  "clat-2028-exam-date": {
+    "title": "CLAT 2028 exam date and official notices",
+    "summary": "Where to check for the exam date, registration window and later changes."
+  },
+  "clat-2028-syllabus-and-pattern": {
+    "title": "CLAT 2028 syllabus and paper pattern",
+    "summary": "What you can practise while you wait for the official 2028 format."
+  },
+  "how-to-prepare-for-clat-2028": {
+    "title": "How to prepare for CLAT 2028",
+    "summary": "A flexible plan for your first week, longer study blocks and final revision."
   }
 }
