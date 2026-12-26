@@ -1,13 +1,13 @@
 ---
 layout: legal
 permalink: /privacy/
-updated: 2026-12-17
+updated: 2026-12-26
 title: "Privacy Policy"
 standfirst: "How CLAT CHAMP handles information in the app, on this website and when you contact us."
 description: "CLAT CHAMP privacy policy: study data in the app and your browser, free web accounts that save your progress, website hosting, fonts, email support and your choices."
 ---
 
-Effective date: **17 December 2026**.
+Effective date: **26 December 2026**.
 
 ## About this policy
 
@@ -35,9 +35,9 @@ If you sign in on a browser that already has progress saved without an account, 
 
 The website is hosted on GitHub Pages. Requests to the website provide GitHub with technical information such as your IP address and browser/request details. GitHub processes this information under its own privacy statement, including for serving and securing its services. We do not control GitHub’s retention periods.
 
-The website currently loads fonts from Google Fonts. Your browser contacts Google to request them, disclosing information such as your IP address, browser details and the requested resource. These font requests are part of the website, not the app’s bundled reading screens. Google’s privacy terms apply to its processing.
+The website’s fonts are served from the website itself, so your browser does not contact Google or another font service to load them.
 
-We have not added advertising, tracking cookies or newsletter forms to the website. The public pages, the blog and the sign-up page of the practice app use Cloudflare Web Analytics, a cookie-free service that counts page views and visits without tracking individual visitors; it does not run inside the signed-in practice app. Cloudflare’s privacy terms apply to its processing. The other measurements are the one-time source record and plan-screen record described under “Web accounts and Razorpay payments”. Sign-in is described above. Blog search, topic filters and the countdown run in your browser; the site does not send your search text to us. The app’s local study storage is separate from website cookies.
+We have not added advertising, tracking cookies or newsletter forms to the website. The public pages, the blog and the sign-up page of the practice app use Cloudflare Web Analytics, a cookie-free service that counts page views and visits without tracking individual visitors; it does not run inside the signed-in practice app. Cloudflare’s privacy terms apply to its processing. The only other measurement is the one-time source record described under “Web accounts”. Sign-in is described above. Blog search, topic filters, the reading speed test and practice without an account run entirely in your browser; the site does not send your search text, answers or scores to us, and practice without an account is not saved. The app’s local study storage is separate from website cookies.
 
 ## When you contact us
 
@@ -47,7 +47,7 @@ Please send only what is needed, and remove personal information from screenshot
 
 ## Sharing and service providers
 
-We do not sell personal information or share it for targeted advertising. Website hosting, font delivery, web sign-in, the network relay and email involve the providers described above. Their services may process information in countries other than your own, under their applicable privacy terms and safeguards. Study history is uploaded only when you use the web version with an account, and then only to our database provider for the purposes described above.
+We do not sell personal information or share it for targeted advertising. Website hosting, web sign-in, the network relay and email involve the providers described above. Their services may process information in countries other than your own, under their applicable privacy terms and safeguards. Study history is uploaded only when you use the web version with an account, and then only to our database provider for the purposes described above.
 
 We may disclose correspondence where necessary to comply with a legal obligation, respond to a lawful request or protect against abuse. We do not authorise service providers to use correspondence we entrust to them for their own advertising.
 
@@ -65,7 +65,7 @@ Your available rights depend on applicable law and may include a right to compla
 
 ## Students and younger users
 
-CLAT CHAMP is an exam-preparation service that may be used by students under 18. The iPhone app has no account registration, and neither the app nor the web version includes advertising or cross-app tracking. A free web account is needed to practise on the web. To create one, a learner gives their first name and must confirm that they are 18 or older, or that a parent or guardian agrees. Premium purchases on the web are intended for a parent or guardian, or for learners aged 18 or over. We use a learner’s information only to provide the practice service, never for advertising or profiling unrelated to their practice. Younger users should involve a parent or guardian before sending personal information by email. A parent or guardian may contact privacy@clatchamp.com to review or delete a child’s account and the information saved to it.
+CLAT CHAMP is an exam-preparation service that may be used by students under 18. The iPhone app has no account registration, and neither the app nor the web version includes advertising or cross-app tracking. A free web account is needed to practise on the web. To create one, a learner gives their first name and must confirm that they are 18 or older, or that a parent or guardian agrees. We use a learner’s information only to provide the practice service, never for advertising or profiling unrelated to their practice. Younger users should involve a parent or guardian before sending personal information by email. A parent or guardian may contact privacy@clatchamp.com to review or delete a child’s account and the information saved to it.
 
 ## Security, external links and changes
 
